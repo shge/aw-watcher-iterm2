@@ -1,0 +1,22 @@
+[project]
+name = "aw-watcher-iterm2"
+version = "0.1.0"
+description = "ActivityWatch watcher that tracks iTerm2 time per project using the session working directory"
+readme = "README.md"
+authors = [
+    { name = "shge", email = "25113178+shge@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "aw-client>=0.5.15",
+]
+
+[project.scripts]
+aw-watcher-iterm2 = "aw_watcher_iterm2.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "PLE", "PLW", "RUF"]
